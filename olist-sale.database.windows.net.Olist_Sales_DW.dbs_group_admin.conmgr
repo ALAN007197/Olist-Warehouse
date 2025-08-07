@@ -1,0 +1,16 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="olist-sale database windows net Olist_Sales_DW dbs_group_admin"
+  DTS:DTSID="{57793771-64DC-4020-8071-87685EFD64FB}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=olist-sale.database.windows.net;User ID=dbs_group_admin;Initial Catalog=Olist_Sales_DW;Provider=MSOLEDBSQL19.1;Persist Security Info=True;Auto Translate=False;Application Name=SSIS-Olist-Warehouse-{57793771-64DC-4020-8071-87685EFD64FB}olist-sales.database.windows.net.Olist_Sales_DW.dbs_group_admin;">
+      <DTS:Password
+        DTS:Name="Password"
+        Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAqzm7lrj77UGb1kvQqJ4LmgAAAAACAAAAAAAQZgAAAAEAACAAAABc2lN+dMcSUxupULoURFBYiqPbK0LlRqqhVRAlhGlnHwAAAAAOgAAAAAIAACAAAAB5aDRQyXdL6hYX7FSNgrrJ1I2C8uZaIwE9LV0MK0cPJ4AAAACIPoXvD6y3ukN2DWmU2slpqs2aM0A7EfaAx8gZQuYjPDZu5F+W3sOtVhNg9nHiazRylYPTAYQGMtlku6UDvq1XDaVtxwTPjdKV5RiaxzSziUTJZsk9Jm5BkgLFzUKUN2O3zwvKB+kcgfcRASacGP4j9OpTSZJYbAbI0viJRexPmUAAAAD4ageG0sRqyXR0IkaPfUCIdBk7DFGLrxQlV7oEu9ky/RQk62Flr6b4lD+RYIHDLDZg2LsBqDs8o4tr3Q/28STO</DTS:Password>
+    </DTS:ConnectionManager>
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
